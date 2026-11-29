@@ -76,7 +76,7 @@ SELECT * FROM Books ORDER BY stock ASC LIMIT 1;
 SELECT SUM(total_amount) AS Total_revenue 
 FROM orders;
 
-------ADVANCE QUSTIONS------
+------ADVANCED QUESTIONS------
 
 
 --1. Retrieve the total number of books sold for each genre:
@@ -86,7 +86,7 @@ JOIN books b ON o.book_id = b.book_id
 GROUP BY b.genre;
 
 
---2. Find the average price of books in the "Fanstay" genre;
+--2. Find the average price of books in the "Fantasy" genre;
 SELECT AVG(price) as average_price
 FROM books
 WHERE genre = 'Fantasy';
